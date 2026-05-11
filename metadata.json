@@ -1,0 +1,8 @@
+{
+  "name": "Blynk Smart Home Dashboard",
+  "description": "Profesional web interface untuk Blynk (V0-V3 relays, V4 Humidity, V5 Temperature) dilengkapi perintah suara.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
